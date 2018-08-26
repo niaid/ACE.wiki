@@ -9,6 +9,6 @@ sudo ugene -ui
 /opt/UGENE/ugene -ui
 ```
 Can download from ugene.net . Install without Full additions.
-
+- cytoscape - search for it in all apps (gui)
 - Home directory where our data goes `~/ace_workshop`
 
