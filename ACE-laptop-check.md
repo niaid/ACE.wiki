@@ -12,6 +12,8 @@ Can download from ugene.net . Install without Full additions.
 - cytoscape - search for it in all apps (gui)
 
 Important directories on the laptops
-- Local server - open Files/Finder > Other Locations > ace's public files on lp-aceug-18.int.ace.ac.ug
+- Local server 
+  - to mount: open Files/Finder > Other Locations > ace's public files on lp-aceug-18.int.ace.ac.ug
+  - once mounted, on command line `/run/user/1000/gvfs/` - directory has long name in there
 - Home directory where our data goes `~/ace_workshop`
 
