@@ -8,6 +8,7 @@ ugene -ui
 sudo ugene -ui
 /opt/UGENE/ugene -ui
 ```
+Can download from ugene.net . Install without Full additions.
 
 - Home directory where our data goes `~/ace_workshop`
 
