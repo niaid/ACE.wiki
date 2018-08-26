@@ -9,4 +9,5 @@ sudo ugene -ui
 /opt/UGENE/ugene -ui
 ```
 
+- Home directory where our data goes `~/ace_workshop`
 
