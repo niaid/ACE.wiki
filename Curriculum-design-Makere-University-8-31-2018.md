@@ -1,4 +1,4 @@
-# meeting with the ACE Uganda faculty on their curriculum
+### meeting with the ACE Uganda Makerere University bioinformatics faculty on their curriculum
 
 * What help do they need from us now?
     * Daudi: what is the load?  how much time do we need to do it well?  how many hours in a week?
