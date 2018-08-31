@@ -76,6 +76,6 @@
 * Feedback mechanism
     * survey monkey
     * from the students and track where they go
-    * Exams/grading - 1 per semester
+    * Exams/grading
     * university has an evaluation and monitoring system for the students to eval the courses
 * 
